@@ -1,0 +1,50 @@
+const ADMIN = "ADMIN";
+const DESIGN_HEAD = "DESIGN HEAD";
+const INVENTORY_MANAGER = "INVENTORY MANAGER";
+const PROJECT_MANAGER = "PROJECT MANAGER";
+const ACCOUNT_MANAGER = "ACCOUNT MANAGER";
+const CLIENT_MANAGER = "CLIENT MANAGER";
+
+// typeCode values allowed in master_dropdown_values.
+// To add a new dropdown later, add one entry here.
+const MASTER_TYPE_CODES = Object.freeze({
+  // prospects
+  PROSPECT_TYPE: "PROSPECT_TYPE",
+  BUILDER_PROJECT_TYPE: "BUILDER_PROJECT_TYPE",
+  // prospect_projects
+  PROJECT_TYPE: "PROJECT_TYPE",
+  PROJECT_STATUS: "PROJECT_STATUS",
+  // prospect_towers
+  TOWER_OCCUPANCY: "TOWER_OCCUPANCY",
+  TOWER_STATUS: "TOWER_STATUS",
+  // inventory_items
+  ITEM_COMPANY: "ITEM_COMPANY",
+  ITEM_CATEGORY: "ITEM_CATEGORY",
+  ITEM_GROUP: "ITEM_GROUP",
+  ITEM_TYPE: "ITEM_TYPE",
+  ITEM_UNIT: "ITEM_UNIT",
+  // companies
+  COMPANY_TYPE: "COMPANY_TYPE",
+  // companyGstRegistrations
+  GST_REGISTRATION_TYPE: "GST_REGISTRATION_TYPE",
+  GST_DEFAULT_CONFIGURATION: "GST_DEFAULT_CONFIGURATION",
+
+  //user for employee 
+  EMPLOYEE_TYPE:"EMPLOYEE_TYPE",
+  DEPARTMENT: "DEPARTMENT",
+  DESIGNATION: "DESIGNATION",
+  // prospect room
+  ROOM_TYPE:"ROOM_TYPE",
+  // prospect_tower_floors (system values BASEMENT, GROUND, PODIUM ... can't be renamed/deleted)
+  FLOOR_TYPE: "FLOOR_TYPE",
+});
+
+module.exports = {
+  MASTER_TYPE_CODES,
+  ADMIN,
+  DESIGN_HEAD,
+  INVENTORY_MANAGER,
+  PROJECT_MANAGER,
+  ACCOUNT_MANAGER,
+  CLIENT_MANAGER,
+};
