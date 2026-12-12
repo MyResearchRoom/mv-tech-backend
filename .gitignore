@@ -1,0 +1,13 @@
+
+node_modules/
+.env
+.env.*
+uploads/
+logs/
+coverage/
+
+*.zip
+
+.DS_Store
+npm-debug.log*
+.claude/

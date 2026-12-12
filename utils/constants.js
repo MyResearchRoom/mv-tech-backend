@@ -1,0 +1,132 @@
+const ADMIN = "ADMIN";
+const DESIGN_HEAD = "DESIGN HEAD";
+const INVENTORY_MANAGER = "INVENTORY MANAGER";
+const PROJECT_MANAGER = "PROJECT MANAGER";
+const ACCOUNT_MANAGER = "ACCOUNT MANAGER";
+const CLIENT_MANAGER = "CLIENT MANAGER";
+
+// typeCode values allowed in master_dropdown_values.
+// To add a new dropdown later, add one entry here.
+const MASTER_TYPE_CODES = Object.freeze({
+  // prospects
+  PROSPECT_TYPE: "PROSPECT_TYPE",
+  BUILDER_PROJECT_TYPE: "BUILDER_PROJECT_TYPE",
+  // prospect_projects
+  PROJECT_TYPE: "PROJECT_TYPE",
+  PROJECT_STATUS: "PROJECT_STATUS",
+  // prospect_towers
+  TOWER_OCCUPANCY: "TOWER_OCCUPANCY",
+  TOWER_STATUS: "TOWER_STATUS",
+  // inventory_items
+  ITEM_COMPANY: "ITEM_COMPANY",
+  ITEM_CATEGORY: "ITEM_CATEGORY",
+  ITEM_GROUP: "ITEM_GROUP",
+  ITEM_TYPE: "ITEM_TYPE",
+  ITEM_UNIT: "ITEM_UNIT",
+  // companies
+  COMPANY_TYPE: "COMPANY_TYPE",
+  // companyGstRegistrations
+  GST_REGISTRATION_TYPE: "GST_REGISTRATION_TYPE",
+  GST_DEFAULT_CONFIGURATION: "GST_DEFAULT_CONFIGURATION",
+
+  //user for employee 
+  EMPLOYEE_TYPE:"EMPLOYEE_TYPE",
+  DEPARTMENT: "DEPARTMENT",
+  DESIGNATION: "DESIGNATION",
+  // prospect room
+  ROOM_TYPE:"ROOM_TYPE",
+  // prospect_tower_floors (system values BASEMENT, GROUND, PODIUM ... can't be renamed/deleted)
+  FLOOR_TYPE: "FLOOR_TYPE",
+  // lower floors between Ground and the upper floors (PODIUM system value, STILT ...)
+  LOWER_FLOOR_TYPE: "LOWER_FLOOR_TYPE",
+  // quotations (quotation_scopes)
+  SCOPE_INCLUSION: "SCOPE_INCLUSION",
+  SCOPE_EXCLUSION: "SCOPE_EXCLUSION",
+  // quotations.warrantyStartsFromId
+  WARRANTY_STARTS_FROM: "WARRANTY_STARTS_FROM",
+  // client_documents.sourceId (system: MANUAL UPLOAD, PURCHASE ORDER) / client_documents.documentTypeId
+  CLIENT_DOCUMENT_SOURCE: "CLIENT_DOCUMENT_SOURCE",
+  CLIENT_DOCUMENT_TYPE: "CLIENT_DOCUMENT_TYPE",
+  // sales_orders.billTypeId (seeded: Credit, Debit)
+  BILL_TYPE: "BILL_TYPE",
+});
+
+// System master values the client document code looks up by name (isSystem: can't be renamed / deleted).
+const CLIENT_DOCUMENT_MASTER = Object.freeze({
+  SOURCE_MANUAL: "Manual Upload",
+  SOURCE_PURCHASE_ORDER: "Purchase Order",
+  TYPE_PURCHASE_ORDER: "Purchase Order",
+});
+
+// activity_log.action values (Activity Timeline tabs of prospect / client / project)
+const ACTIVITY_ACTIONS = Object.freeze({
+  CREATED: "CREATED",
+  UPDATED: "UPDATED",
+  TOWERS_ADDED: "TOWERS_ADDED",
+  DOCUMENT_UPLOADED: "DOCUMENT_UPLOADED",
+  DOCUMENT_DELETED: "DOCUMENT_DELETED",
+  ESTIMATION_CREATED: "ESTIMATION_CREATED",
+  ESTIMATION_REVISED: "ESTIMATION_REVISED",
+  ESTIMATION_SENT: "ESTIMATION_SENT",
+  ESTIMATION_APPROVED: "ESTIMATION_APPROVED",
+  ESTIMATION_REJECTED: "ESTIMATION_REJECTED",
+  QUOTATION_CREATED: "QUOTATION_CREATED",
+  QUOTATION_UPDATED: "QUOTATION_UPDATED",
+  QUOTATION_REVISED: "QUOTATION_REVISED",
+  QUOTATION_SENT: "QUOTATION_SENT",
+  QUOTATION_ACCEPTED: "QUOTATION_ACCEPTED",
+  QUOTATION_REJECTED: "QUOTATION_REJECTED",
+  QUOTATION_CANCELLED: "QUOTATION_CANCELLED",
+  QUOTATION_DELETED: "QUOTATION_DELETED",
+  CONVERTED: "CONVERTED",
+  PARTIALLY_CONVERTED: "PARTIALLY_CONVERTED",
+  PROJECTS_ADDED: "PROJECTS_ADDED",
+  PO_CREATED: "PO_CREATED",
+  PO_UPDATED: "PO_UPDATED",
+  PO_DELETED: "PO_DELETED",
+  SO_CREATED: "SO_CREATED",
+  SO_UPDATED: "SO_UPDATED",
+  SO_CONFIRMED: "SO_CONFIRMED",
+  SO_COMPLETED: "SO_COMPLETED",
+  SO_CANCELLED: "SO_CANCELLED",
+  WO_CREATED: "WO_CREATED",
+  WO_UPDATED: "WO_UPDATED",
+  WO_ISSUED: "WO_ISSUED",
+  WO_STARTED: "WO_STARTED",
+  WO_PROGRESS_UPDATED: "WO_PROGRESS_UPDATED",
+  WO_COMPLETED: "WO_COMPLETED",
+  WO_CLOSED: "WO_CLOSED",
+  WO_CANCELLED: "WO_CANCELLED",
+});
+
+// Sidebar screen keys (modules.key). Same values as the frontend sidebarMenu.js keys.
+// Used with checkAccess() on routes: checkAccess(MODULE_KEYS.PROSPECTS)
+const MODULE_KEYS = Object.freeze({
+  DASHBOARD: "dashboard",
+  PROSPECTS: "prospects",
+  CLIENTS: "clients",
+  PROJECTS: "projects",
+  DESIGN_DRAWINGS: "design-drawings",
+  BOQ_ESTIMATION: "boq-estimation",
+  QUOTATIONS_PO: "quotations-po",
+  PROCUREMENT: "procurement",
+  INVENTORY_GRN: "inventory-grn",
+  EXECUTION: "execution",
+  FINANCE_ACCOUNTS: "finance-accounts",
+  APPROVALS: "approvals",
+  REPORTS: "reports",
+  SETTINGS: "settings",
+});
+
+module.exports = {
+  MASTER_TYPE_CODES,
+  CLIENT_DOCUMENT_MASTER,
+  ACTIVITY_ACTIONS,
+  MODULE_KEYS,
+  ADMIN,
+  DESIGN_HEAD,
+  INVENTORY_MANAGER,
+  PROJECT_MANAGER,
+  ACCOUNT_MANAGER,
+  CLIENT_MANAGER,
+};
