@@ -1,0 +1,12 @@
+
+node_modules/
+
+uploads/
+logs/
+coverage/
+
+*.zip
+
+.DS_Store
+npm-debug.log*
+.claude/
